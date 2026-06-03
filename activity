@@ -1,0 +1,9 @@
+x = 7
+y = "Krishna"
+
+print(x)
+print(y)
+
+name = input("Enter your name: ")
+
+print("Welcome to the world of python", name)
